@@ -25,3 +25,4 @@ You will get three slides:
 After uploading this cartridge and adding plugin_light_cms to the cartridge path, proceed to:
 
 * [Configuration](https://github.com/mmatacena/plugin_light_cms/wiki/Configuration/)
+* [Test](https://github.com/mmatacena/plugin_light_cms/wiki/Test/)
