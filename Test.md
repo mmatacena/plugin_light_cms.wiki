@@ -10,7 +10,7 @@ Open the Storefront and check if it working.
 
 **All good, the plugin_light_cms is installed and it's working fine!**
 
-## Test DIS
+## DIS
 
 If you have installed the plugin_dis and you want to check if it's working along with plugin_light_cms, you have to set only Desktop Image in the Content Asset configuration.
 
