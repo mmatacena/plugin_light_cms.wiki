@@ -1,6 +1,6 @@
 The cartridge will provide the possibility to insert a banner hero or slider without writing any line of HTML. Moreover it will use DIS to resize images. The cartridge adds to the content asset a group of attributes called *Media*.
 
-As per image below, you can see that for defining the hero banner of new Storefront Reference Architecture, you just need to insert some attributes in the new Attributes Group (Media). In the case, we filled *Copy Text* (text over image), *Desktop Image* and the *Component Type* that drives how to render the media and the text. The other two resolution images (if empty) are resized using DIS.
+As per image below, you can see that for defining the hero banner of new Storefront Reference Architecture, you just need to insert some attributes in the new Attributes Group (Media). In the case, we filled **Copy Text** (text over image), **Desktop Image** and the **Component Type** that drives how to render the media and the text. The other two resolution images (if empty) are resized using DIS.
 
 ![Content Asset Configuration](https://github.com/mmatacena/plugin_light_cms/blob/master/wiki/Content_Asset_Configuration.png)
 
