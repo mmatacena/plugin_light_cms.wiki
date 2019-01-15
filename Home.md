@@ -24,6 +24,4 @@ You will get three slides:
 
 After uploading this cartridge and adding plugin_light_cms to the cartridge path, proceed to:
 
-* Configuration of System Object Types
-* Configuration of Content Asset and Content Slot
-
+* [Configuration](https://github.com/mmatacena/plugin_light_cms/wiki/Configuration/)
