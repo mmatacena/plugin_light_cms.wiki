@@ -1,6 +1,6 @@
 Managing homepage banner hero or slider without writing HTML.
 
-## Main Features
+## Features
 
 **Manage Hero Banner (Content Slot 'home-main-m') with**
 
