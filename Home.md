@@ -1,4 +1,4 @@
-Managing homepage banner hero or slider without writing HTML.
+Managing some contents without writing HTML.
 
 ## Features
 
