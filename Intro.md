@@ -1,0 +1,24 @@
+Managing some contents without writing HTML.
+
+## Features
+
+**Manage Hero Banner (Content Slot 'home-main-m') with**
+
+* Single Image with text over and link to a product or category
+* Slider with multiple images with text over and link to a product or category
+* Video
+
+![Homepage Top](https://github.com/mmatacena/plugin_light_cms/blob/master/wiki/Homepage_1.png)
+
+**Manage Bottom Banner (Content Slot 'home-product-set-m') with**
+
+* Single Image with text over and link to a product or category
+
+![Homepage Bottom](https://github.com/mmatacena/plugin_light_cms/blob/master/wiki/Homepage_2.png)
+
+The plugin uses _plugin_dis_ to resize the images dinamically.
+
+## How it works
+
+* [Homepage](https://github.com/mmatacena/plugin_light_cms/wiki/Homepage/)
+* [Story](https://github.com/mmatacena/plugin_light_cms/wiki/Story/)
