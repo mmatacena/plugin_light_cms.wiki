@@ -20,5 +20,5 @@ The plugin uses _plugin_dis_ to resize the images dinamically.
 
 ## How it works
 
-* [Homepage](https://github.com/mmatacena/plugin_light_cms/wiki/Homepage/)
-* [Story](https://github.com/mmatacena/plugin_light_cms/wiki/Story/)
+* [Homepage](https://github.com/mmatacena/plugin_light_cms/wiki/1.-Homepage/)
+* [Story](https://github.com/mmatacena/plugin_light_cms/wiki/2.-Story/)
