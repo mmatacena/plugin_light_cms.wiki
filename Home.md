@@ -16,6 +16,14 @@ Managing some contents without writing HTML.
 
 ![Homepage Bottom](https://github.com/mmatacena/plugin_light_cms/blob/master/wiki/Homepage_2.png)
 
+**Manage Story (Content Slot 'story-scenes') with**
+
+* Single scene with a background image and simple title
+* Single scene with a background image and a text with a light background
+* Single scene with a background image and a text with a dark background
+* Single scene with a background image, a simple title and a optional button
+
+
 The plugin uses _plugin_dis_ to resize the images dinamically.
 
 ## How it works
