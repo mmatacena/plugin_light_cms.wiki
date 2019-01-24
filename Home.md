@@ -23,6 +23,8 @@ Managing some contents without writing HTML.
 * Single scene with a background image and a text with a dark background
 * Single scene with a background image, a simple title and a optional button
 
+![Story](http://oi68.tinypic.com/2meolm8.jpg)
+
 
 The plugin uses _plugin_dis_ to resize the images dinamically.
 
